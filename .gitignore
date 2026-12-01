@@ -1,0 +1,18 @@
+# Binaries
+/pulsecheck
+*.exe
+*.out
+
+# Test & coverage outputs
+*.test
+coverage.out
+
+# Local DB files (for Milestone 6)
+*.db
+*.db-shm
+*.db-wal
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/
